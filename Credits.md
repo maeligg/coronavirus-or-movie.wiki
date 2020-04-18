@@ -1,0 +1,2 @@
+Corona icon: [Freepik](https://www.freepik.com/free-vector/stop-coronavirus-concept-illustration_7476964.htm)
+Clap icon: [Freepik](https://www.freepik.com/free-vector/bundle-cinema-entertainment-set-icons_5720507.htm)
