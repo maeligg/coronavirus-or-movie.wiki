@@ -1,2 +1,2 @@
 - Corona icon: [Freepik](https://fr.freepik.com/photos-vecteurs-libre/logo)
-- Clap icon: [Freepik](https://www.freepik.com/free-vector/bundle-cinema-entertainment-set-icons_5720507.htm)
+- Clap icon: [Freepik](https://fr.freepik.com/photos-vecteurs-libre/appareil-photo)
